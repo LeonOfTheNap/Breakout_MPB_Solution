@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Main MPB - SSD\\source\\repos\\Breakout_MPB_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D4DF7EB-656C-4F49-9F26-EB56F9D08D42}|Breakout_MPB\\Breakout_MPB.vcxproj|C:\\Users\\Main MPB - SSD\\source\\repos\\Breakout_MPB_Solution\\Breakout_MPB\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8D4DF7EB-656C-4F49-9F26-EB56F9D08D42}|Breakout_MPB\\Breakout_MPB.vcxproj|solutionrelative:Breakout_MPB\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Main MPB - SSD\\source\\repos\\Breakout_MPB_Solution\\Breakout_MPB\\main.cpp",
+              "RelativeDocumentMoniker": "Breakout_MPB\\main.cpp",
+              "ToolTip": "C:\\Users\\Main MPB - SSD\\source\\repos\\Breakout_MPB_Solution\\Breakout_MPB\\main.cpp",
+              "RelativeToolTip": "Breakout_MPB\\main.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-04T19:25:50.957Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
